@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "SaaS website research data (2026)"
+abstract: "Open data from four studies of B2B SaaS websites: what visitors can do without a human, what pricing pages show, how sign-up flows start, and which product tour and interactive demo tools companies use."
+authors:
+  - family-names: Cretsu
+    given-names: Andrey
+    affiliation: Cueston
+version: "1.0.0"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+url: "https://cueston.com"
+repository-code: "https://github.com/andreycretsu/saas-website-research"
+keywords: [SaaS, pricing pages, user onboarding, product tours, interactive demos, sign-up flows, product adoption]

@@ -1,0 +1,501 @@
+company,website,yc_batch,team_size,checked_at_utc,in_analysis,demo_cta,self_serve_cta,pricing_link,live_chat,ai_agent,interactive_demo,scheduler,video,demo_page_has_form
+Carbic,http://carbic.com,Winter 2016,8,2026-11-13T14:46,no,,,,,,,,,
+Instrumentl,https://www.instrumentl.com,Summer 2016,100,2026-11-13T14:46,no,,,,,,,,,
+Laminar,https://laminar.sh,Summer 2024,6,2026-11-13T14:46,yes,yes,yes,yes,,,,,,
+Matidor.com,https://matidor.com/,Summer 2021,6,2026-11-13T14:46,yes,yes,yes,yes,,,,calendly,youtube,no
+Confident LIMS,https://confidentlims.com,Summer 2015,17,2026-11-13T14:46,yes,yes,yes,yes,,,,calendly,,yes
+ComplyDo,https://www.complydo.io/,Fall 2025,17,2026-11-13T14:46,yes,yes,yes,no,,,,hubspot_meetings,,no
+Carbonfact,http://www.carbonfact.com,Summer 2021,45,2026-11-13T14:46,yes,yes,no,yes,hubspot_chat,,,,,yes
+Probo,https://www.probo.com?utm_source=yc-bookface,Spring 2025,6,2026-11-13T14:46,yes,yes,no,no,,,,,,yes
+Method Financial,https://methodfi.com,Summer 2019,50,2026-11-13T14:46,yes,yes,no,no,,,,,,no
+Bulk MRO Industrial Supply,http://www.bulkmro.com,Winter 2017,170,2026-11-13T14:46,yes,no,no,no,,,,,,
+&AI,https://www.tryandai.com/,Summer 2024,7,2026-11-13T14:46,yes,yes,yes,yes,,,,calendly,,no
+Flagright,https://flagright.com,Winter 2022,58,2026-11-13T14:46,yes,yes,no,no,,,,,,no
+Postscript,https://postscript.io,Winter 2019,180,2026-11-13T14:46,yes,yes,yes,yes,,qualified,,,,no
+Dojah Inc,https://www.dojah.io,Winter 2022,30,2026-11-13T14:46,yes,yes,yes,yes,,,,calendly,,no
+Cartpanda,https://cartpanda.com/,Summer 2021,60,2026-11-13T14:46,no,,,,,,,,,
+AllSome Fulfillment,https://www.allsome.com,Winter 2019,18,2026-11-13T14:46,yes,no,yes,yes,,,,,,
+Nabis,https://www.nabis.com/,Winter 2019,700,2026-11-13T14:46,yes,no,yes,no,,,,,,
+Hyperspell,https://hyperspell.com,Fall 2025,8,2026-11-13T14:47,yes,yes,no,no,,,,calendly,,
+BrainHi,https://www.brainhi.com,Summer 2018,18,2026-11-13T14:47,yes,yes,no,no,,,,,,
+Relate,https://www.relate.so/,Summer 2022,7,2026-11-13T14:47,yes,yes,yes,yes,,,,,,yes
+Heptabase,https://heptabase.com/,Winter 2022,10,2026-11-13T14:48,yes,no,yes,yes,,,,,,
+SwiftSku,https://swiftsku.com,Winter 2021,35,2026-11-13T14:48,yes,no,yes,no,,,,,,
+AgendaPro,https://www.agendapro.com,Winter 2021,50,2026-11-13T14:48,yes,no,no,no,,,,,,
+Quo (fka OpenPhone),https://www.quo.com,Summer 2018,125,2026-11-13T14:48,yes,yes,yes,yes,,,,default,vidyard youtube,no
+Yummy,https://www.yummysuperapp.com/,Summer 2021,260,2026-11-13T14:48,yes,no,no,no,,,,,,
+Zeplin,https://zeplin.io,Summer 2015,140,2026-11-13T14:46,yes,yes,yes,yes,,,,,,
+Agency,https://GetAgency.com,Winter 2022,50,2026-11-13T14:49,yes,yes,yes,yes,,,,,,yes
+Imgix,https://www.imgix.com,Summer 2011,34,2026-11-13T14:49,yes,yes,yes,yes,hubspot_chat,,,,,yes
+Flexport,https://www.flexport.com/careers/jobs/,Winter 2014,3000,2026-11-13T14:46,yes,no,yes,yes,,,,,,
+Caribou,https://usecaribou.com,Winter 2019,10,2026-11-13T14:46,yes,no,no,no,,,,,,
+Truora,https://www.truora.com/,Winter 2019,80,2026-11-13T14:46,yes,no,no,no,hubspot_chat,,,,,
+Flightfox,http://flightfox.com,Summer 2012,25,2026-11-13T14:49,yes,yes,yes,yes,,,,,,yes
+Cyble,https://cyble.com/,Winter 2021,197,2026-11-13T14:50,no,,,,,,,,,
+Podium,https://podium.com,Winter 2016,1000,2026-11-13T14:49,yes,yes,no,yes,,,,,wistia,yes
+Hypercore,https://www.hypercore.ai/,Summer 2021,7,2026-11-13T14:50,yes,yes,no,no,,,,hubspot_meetings,youtube,yes
+Amplitude,https://amplitude.com,Winter 2012,750,2026-11-13T14:47,yes,yes,yes,yes,,,,,wistia,yes
+Avo,https://www.avo.app/,Winter 2019,10,2026-11-13T14:50,yes,yes,no,yes,,,,calendly,,no
+Jiga,https://jiga.io,Winter 2021,25,2026-11-13T14:50,no,,,,,,,,,
+Tennr,https://www.tennr.com,Winter 2023,205,2026-11-13T14:50,yes,yes,yes,no,,,,,,yes
+Vitalize,https://vitalize.care,Winter 2023,28,2026-11-13T14:50,yes,yes,no,no,,,,,,yes
+GimBooks,https://gimbooks.com/,Winter 2021,16,2026-11-13T14:50,yes,no,yes,yes,,,,,,
+HUD,https://www.hud.ai,Winter 2025,24,2026-11-13T14:50,yes,yes,no,no,,,,,,
+Leaping AI,https://www.leapingai.com,Winter 2025,13,2026-11-13T14:50,yes,yes,no,yes,,,,,,yes
+Sherloq,http://sherloqdata.io/,Winter 2023,6,2026-11-13T14:51,yes,yes,yes,yes,,,,,,yes
+Runa,http://runahr.com/,Winter 2018,100,2026-11-13T14:50,yes,no,no,no,zendesk,,,,,
+Reforged Labs,https://reforgedlabs.com/,Winter 2022,19,2026-11-13T14:51,no,,,,,,,,,
+Take App,https://www.take.app,Winter 2022,7,2026-11-13T14:51,yes,no,yes,yes,,,,,,
+Promptless,https://promptless.ai/,Winter 2025,5,2026-11-13T14:51,yes,yes,yes,yes,,,,cal_com,,yes
+Switchboard,https://www.onswitchboard.com,Winter 2019,24,2026-11-13T14:51,yes,yes,yes,yes,hubspot_chat,,supademo,,,yes
+Vimmerse,https://vimmerse.net,Winter 2022,10,2026-11-13T14:52,yes,yes,no,yes,crisp,,,calendly,,
+Thematic,http://www.getthematic.com,Summer 2017,20,2026-11-13T14:52,yes,yes,no,yes,,,,,,no
+Transfez,https://www.itsjack.com,Winter 2022,50,2026-11-13T14:46,yes,yes,no,no,,,,,,no
+Axross Pte Ltd,https://www.axross.co/,Winter 2022,10,2026-11-13T14:52,yes,no,no,no,,,,,,
+Dyspatch,https://www.dyspatch.io,Winter 2014,20,2026-11-13T14:52,yes,yes,no,yes,,,,,,no
+Fours,https://fours.com,Winter 2023,76,2026-11-13T14:49,yes,yes,no,yes,,,,cal_com,,no
+Twenty,https://twenty.com,Summer 2023,11,2026-11-13T14:52,yes,yes,yes,yes,,,,,,
+Pandai,https://www.pandai.org,Summer 2021,32,2026-11-13T14:46,yes,yes,yes,yes,,,,,,no
+Woz,https://www.wozcode.com/,Winter 2025,8,2026-11-13T14:49,yes,no,yes,yes,intercom,,,,,
+Conduit,http://helloconduit.com,Winter 2023,15,2026-11-13T14:52,yes,yes,no,no,,,navattic,,,no
+Tailor,https://www.tailor.tech/,Summer 2022,40,2026-11-13T14:52,yes,yes,yes,no,,,,,,no
+Athelas,http://athelas.com,Summer 2016,1000,2026-11-13T14:52,yes,yes,no,no,,,,,,yes
+VantedgeAI,https://www.vantedgeai.com/,Winter 2022,11,2026-11-13T14:50,yes,no,no,yes,,,,,,
+Metal,http://www.metal.so,Winter 2023,21,2026-11-13T14:53,yes,yes,no,yes,,,,,,yes
+Cash Flow Portal,https://www.cashflowportal.com/,Winter 2022,19,2026-11-13T14:53,yes,yes,yes,yes,,,,,,no
+Dover,https://dover.com,Summer 2019,12,2026-11-13T14:50,yes,no,yes,yes,,,,calendly,,
+PiinPoint,https://piinpoint.com,Winter 2014,20,2026-11-13T14:53,yes,yes,yes,yes,intercom,,,calendly,youtube,yes
+Jitter,https://jitter.video,Winter 2020,7,2026-11-13T14:53,yes,yes,yes,yes,intercom,,,,,yes
+hotglue,https://hotglue.com,Summer 2021,13,2026-11-13T14:53,yes,yes,yes,yes,chatwoot,,,,,yes
+Simbie AI,http://www.simbie.ai,Summer 2023,5,2026-11-13T14:54,yes,no,no,no,,,,,,
+Ambition,https://ambition.com,Winter 2014,55,2026-11-13T14:54,yes,yes,no,yes,,,storylane,revenuehero,vimeo,yes
+WareIQ,https://www.wareiq.com/,Summer 2020,50,2026-11-13T14:54,yes,no,yes,yes,,,,,,
+Peoplebox.ai,https://www.peoplebox.ai,Summer 2022,75,2026-11-13T14:54,yes,yes,no,yes,,,storylane,,,yes
+Alpha Vantage,https://www.alphavantage.co/,Summer 2018,25,2026-11-13T14:54,yes,no,no,no,,chatbase,,,,
+Resquared,http://re2.ai,Winter 2021,40,2026-11-13T14:54,yes,yes,no,yes,hubspot_chat,,,,,no
+Lanesurf,https://www.lanesurf.com/,Summer 2025,14,2026-11-13T14:54,yes,yes,no,no,,,,calendly,,no
+Version Story Compare,https://versionstory.com/,Winter 2021,30,2026-11-13T14:54,yes,yes,yes,no,,,,,,yes
+Kyber,https://askkyber.com,Winter 2023,5,2026-11-13T14:55,yes,yes,no,no,,,,calendly,youtube,no
+Vesence,https://vesence.com,Spring 2025,10,2026-11-13T14:52,yes,no,no,no,,,,,,
+Compra Rápida,https://www.comprarapida.co/,Winter 2022,21,2026-11-13T14:55,no,,,,,,,,,
+Release,https://release.com,Winter 2020,26,2026-11-13T14:55,yes,yes,yes,yes,,,,calendly,,no
+Aura Vision,https://auravision.ai,Winter 2019,10,2026-11-13T14:52,yes,yes,no,no,,,,calendly,,
+Anima App,https://www.animaapp.com,Summer 2018,20,2026-11-13T14:55,yes,no,yes,yes,,,,,,
+Kaagaz,https://kaagaz.app,Winter 2022,11,2026-11-13T14:52,yes,no,no,no,,,,,,
+Metal,https://metal.ai/,Winter 2023,17,2026-11-13T14:55,yes,yes,no,no,,,,,,yes
+Streak,http://streak.com,Summer 2011,35,2026-11-13T14:56,yes,yes,yes,yes,intercom,,,calendly,vimeo,
+Cognition IP,https://www.cognitionip.com,Winter 2018,12,2026-11-13T14:56,yes,no,yes,no,,,,calendly,,
+Concourse,https://concourse.ai/,Winter 2023,15,2026-11-13T14:53,yes,yes,yes,no,,,,,,
+Hive,http://www.hive.co,Summer 2014,65,2026-11-13T14:56,no,,,,,,,,,
+Vobi,https://www.vobi.com.br,Winter 2022,45,2026-11-13T14:56,yes,no,no,no,,,,,,
+Awesomic,https://www.awesomic.com/?ref=yc,Summer 2021,150,2026-11-13T14:56,yes,yes,yes,yes,intercom,,,,,no
+Trigger.dev,https://trigger.dev,Winter 2023,17,2026-11-13T14:56,yes,no,yes,yes,,,,,,
+Fondo,https://fondo.com,Winter 2018,80,2026-11-13T14:56,yes,yes,yes,yes,,,,revenuehero,,yes
+Front,https://front.com,Summer 2014,385,2026-11-13T14:53,yes,yes,yes,yes,,qualified,,,wistia,
+clicOH,http://clicoh.com/,Winter 2021,155,2026-11-13T14:56,yes,no,yes,no,,,,,youtube,
+Great Question,https://greatquestion.co,Winter 2021,41,2026-11-13T14:56,yes,yes,yes,yes,,,,,,yes
+AiSDR,https://aisdr.com/,Summer 2023,34,2026-11-13T14:57,yes,yes,yes,yes,hubspot_chat,,,hubspot_meetings,,yes
+CTGT,https://www.ctgt.ai/,Fall 2024,10,2026-11-13T14:57,yes,no,no,no,,,,cal_com,,
+Humaans,https://humaans.io,Winter 2021,48,2026-11-13T14:57,yes,yes,no,yes,intercom,,,chilipiper,,no
+Clearline,https://useclearline.com,Summer 2022,5,2026-11-13T14:58,yes,no,no,yes,,,,,,
+Cekura,https://www.cekura.ai/,Fall 2024,15,2026-11-13T14:56,yes,yes,yes,yes,,,,,,yes
+Clearest Health,https://clearesthealth.com/,Summer 2023,11,2026-11-13T14:58,no,,,,,,,,,
+Finlens,https://finlens.app,Winter 2020,6,2026-11-13T14:58,yes,yes,yes,yes,,,,,,
+QuotaBook,https://www.quotabook.com/en,Winter 2021,50,2026-11-13T14:58,yes,no,no,no,,,,,,
+Portão 3,https://portao3.com.br,Summer 2021,40,2026-11-13T14:58,yes,no,no,no,,,,,,
+Hyperbound,https://hyperbound.ai,Summer 2023,30,2026-11-13T14:55,yes,yes,yes,yes,,,,default,,no
+Dailybot,https://www.dailybot.com/,Summer 2021,11,2026-11-13T14:52,yes,yes,yes,yes,plain,,,,youtube,yes
+Glide,https://www.glideapps.com,Winter 2019,46,2026-11-13T14:58,yes,yes,yes,yes,hubspot_chat intercom,,,,,no
+Miggos,https://miggos.com/,Winter 2022,20,2026-11-13T14:59,no,,,,,,,,,
+Rivia.AI,https://rivia.ai,Summer 2021,5,2026-11-13T14:59,yes,yes,yes,yes,,,,,,
+Blaze,https://withblaze.app/,Winter 2022,10,2026-11-13T14:59,no,,,,,,,,,
+Heyfood,https://heyfood.africa/,Winter 2022,40,2026-11-13T14:59,yes,no,yes,no,,,,,,
+Ridecell,https://www.ridecell.com,Winter 2012,88,2026-11-13T14:56,yes,yes,no,no,,,,calendar_google,,
+Vector,https://vector.co,Winter 2023,20,2026-11-13T14:59,yes,yes,no,yes,,,navattic,,,yes
+Mezmo,https://www.mezmo.com/,Winter 2015,172,2026-11-13T14:59,yes,yes,yes,yes,intercom,,,,,yes
+Sakneen,http://www.sakneen.com/,Winter 2020,9,2026-11-13T14:59,yes,yes,no,yes,,,,calendly,,
+Cortex,https://cortex.io/,Winter 2020,100,2026-11-13T14:59,yes,yes,no,yes,,,,default,,yes
+Cardda,https://cardda.com,Winter 2022,5,2026-11-13T14:59,yes,no,no,no,intercom,,,,,
+Cero,https://cero.ai,Summer 2021,10,2026-11-13T15:00,yes,no,no,no,,,,,,
+Flockjay,https://flockjay.com,Winter 2019,10,2026-11-13T15:00,yes,yes,no,no,,,,revenuehero,,yes
+Popl,https://popl.co/,Winter 2021,70,2026-11-13T15:00,yes,yes,yes,yes,,,,chilipiper,,no
+Cone,https://www.getcone.io,Summer 2022,8,2026-11-13T15:00,yes,yes,yes,yes,,,,cal_com calendly,,no
+GetAccept,https://www.getaccept.com,Winter 2016,200,2026-11-13T15:00,yes,yes,yes,yes,hubspot_chat,,,,,yes
+Axis,http://axis.xyz,Winter 2022,15,2026-11-13T15:00,yes,yes,no,no,,,,,,
+Ditto,http://dittowords.com,Winter 2020,14,2026-11-13T15:00,yes,yes,yes,yes,intercom,,,calendly,,
+Observant AI,https://www.observantai.com,Winter 2018,5,2026-11-13T15:00,yes,yes,no,no,,,,calendly,,
+NimbleRx,http://nimblerx.com,Winter 2015,130,2026-11-13T15:01,yes,yes,no,no,,,,,,yes
+Weave,https://weaveos.com,Winter 2025,16,2026-11-13T14:55,yes,yes,yes,yes,,,,,,yes
+SalaryBook,https://salarybook.co.in/,Summer 2021,7,2026-11-13T15:01,yes,yes,yes,yes,,,,,,
+Stream,http://www.stream.claims,Summer 2022,15,2026-11-13T15:01,yes,yes,no,no,,,,hubspot_meetings,,
+Slite,https://slite.com/,Winter 2018,40,2026-11-13T14:58,yes,yes,yes,yes,intercom,,,calendly,,yes
+Feather,https://featherhq.com,Summer 2022,8,2026-11-13T15:01,yes,yes,no,no,,,,,,
+Superside,http://www.superside.com,Winter 2016,850,2026-11-13T15:02,yes,yes,no,yes,,,,,wistia,
+Stably AI (Orca),http://onorca.dev/,Winter 2022,25,2026-11-13T14:59,yes,no,no,no,,,,,,
+Unravel Carbon,http://unravelcarbon.com,Winter 2022,42,2026-11-13T15:02,yes,yes,no,yes,,,,,,no
+dili,https://www.dili.com,Summer 2023,15,2026-11-13T14:56,yes,yes,no,no,,,,,,yes
+Inventive AI,https://www.inventive.ai/,Summer 2023,15,2026-11-13T15:02,yes,yes,no,yes,,,,hubspot_meetings,,yes
+zeroheight,https://zeroheight.com,Summer 2019,55,2026-11-13T14:56,yes,yes,yes,yes,hubspot_chat,,,,,yes
+Arva AI,https://www.arva.ai,Summer 2024,20,2026-11-13T15:02,yes,yes,no,no,,,,calendar_google,,no
+Revyl,https://www.revyl.com,Fall 2024,16,2026-11-13T15:02,yes,yes,yes,yes,,,,,,
+Thera,https://www.getthera.com,Summer 2022,15,2026-11-13T15:02,yes,no,yes,yes,intercom,,,default,,
+Workflow86,https://www.workflow86.com,Winter 2022,6,2026-11-13T15:02,yes,no,no,yes,intercom,,,,,
+Juicebox,https://juicebox.ai/,Summer 2022,100,2026-11-13T15:02,yes,yes,yes,yes,,,,,,
+Kaya,https://www.usekaya.com/,Summer 2021,12,2026-11-13T15:02,yes,no,no,no,chatwoot,,,calendly,,
+SALT,https://salt.pe,Winter 2022,14,2026-11-13T15:02,yes,no,yes,no,,,,,,
+Bitrise,https://bitrise.io,Winter 2017,243,2026-11-13T15:02,yes,yes,yes,yes,intercom,,,,,yes
+MixRank,https://mixrank.com,Summer 2011,31,2026-11-13T15:03,yes,no,yes,no,,,,,,
+Mayan,https://www.mayan.co,Winter 2021,14,2026-11-13T15:03,yes,yes,yes,yes,,,,,,yes
+Artillery,https://www.artillery.io,Summer 2021,5,2026-11-13T15:00,yes,no,yes,yes,,,,,,
+Pump.co,https://www.pump.co/,Summer 2022,75,2026-11-13T15:03,yes,yes,yes,yes,hubspot_chat,,,revenuehero,,yes
+REVER,https://itsrever.com/,Summer 2022,35,2026-11-13T15:03,yes,yes,no,no,,,,hubspot_meetings,,no
+Roofr,https://roofr.com/,Summer 2017,40,2026-11-13T15:04,yes,yes,yes,yes,hubspot_chat intercom,,,,youtube,yes
+IcePanel,https://icepanel.io,Winter 2023,9,2026-11-13T15:04,yes,yes,no,yes,,,,,,
+Benchling,http://benchling.com,Summer 2012,750,2026-11-13T15:01,yes,yes,yes,yes,drift,,,,,yes
+Finto,https://www.gofinto.com/,Summer 2025,10,2026-11-13T15:04,yes,yes,no,no,,,,,,no
+MarqVision,https://www.marqvision.com/,Summer 2021,200,2026-11-13T15:04,yes,yes,no,yes,,,,,,yes
+Copia,http://www.gocopia.com,Winter 2016,20,2026-11-13T15:04,yes,yes,yes,no,,,,,,
+HENRY,https://www.soyhenry.com/hiring-en,Summer 2020,100,2026-11-13T15:01,yes,yes,no,no,,,,,,
+Alguna,https://alguna.com,Summer 2023,10,2026-11-13T14:59,yes,yes,yes,yes,chatwoot,,,,,yes
+Cashboard,https://www.cashboard.co,Summer 2022,6,2026-11-13T15:05,yes,yes,no,yes,,,,cal_com savvycal,,no
+Aside,https://aside.com,Fall 2025,8,2026-11-13T15:05,yes,no,no,yes,,,,,,
+Verihubs,https://verihubs.com,Summer 2021,63,2026-11-13T15:05,yes,no,no,yes,,,,,,
+Thunkable,http://thunkable.com,Winter 2016,40,2026-11-13T15:05,yes,no,yes,yes,,,,,,
+Jet Admin,https://jetadmin.io,Winter 2020,8,2026-11-13T15:05,yes,yes,yes,yes,intercom,,,calendly,youtube,no
+Aspire,https://aspireapp.com,Winter 2018,500,2026-11-13T15:05,yes,yes,yes,yes,,,,,,yes
+Laylo,https://laylo.com,Summer 2020,24,2026-11-13T15:06,yes,yes,yes,yes,intercom,,,,,yes
+Skyhook,https://skyhook.io,Winter 2023,7,2026-11-13T15:06,yes,yes,yes,yes,,,arcade,,,yes
+Diversion,https://diversion.dev,Summer 2022,14,2026-11-13T15:06,yes,yes,yes,yes,intercom,,,calendly,,no
+Remi,https://www.remihq.com,Winter 2022,170,2026-11-13T15:07,yes,no,no,no,,,,,,
+Extend,https://www.extend.ai/,Winter 2023,25,2026-11-13T15:05,yes,yes,yes,yes,,,,,,yes
+Coval,https://coval.dev,Summer 2024,10,2026-11-13T15:07,yes,yes,yes,yes,,,,,,yes
+Corgea,https://www.corgea.com/,Summer 2023,6,2026-11-13T15:07,yes,yes,yes,yes,,,,,,yes
+Fountain,http://fountain.com,Summer 2015,200,2026-11-13T15:07,yes,yes,yes,no,,,,chilipiper,wistia,yes
+Swif.ai,https://www.swif.ai,Summer 2020,20,2026-11-13T15:07,yes,yes,yes,yes,intercom,,,,,yes
+Pyxai,https://www.pyxai.com,Winter 2019,5,2026-11-13T15:04,yes,no,no,no,,,,,,
+Lab0,https://lab0.ai,Spring 2026,10,2026-11-13T15:07,yes,no,no,no,,,,calendly,,
+Veriff,https://veriff.com/,Winter 2018,600,2026-11-13T15:04,yes,yes,no,yes,,,,,,yes
+Zeal,https://www.zeal.com,Summer 2019,45,2026-11-13T15:07,yes,yes,no,no,,,,,,yes
+Fieldproxy,http://fieldproxy.ai/,Winter 2022,15,2026-11-13T15:08,yes,yes,no,yes,crisp,,,,,yes
+Complete,https://complete.so,Winter 2022,5,2026-11-13T15:08,yes,yes,no,no,,,,,wistia,yes
+Govly,https://www.govly.com/,Summer 2021,30,2026-11-13T15:08,yes,yes,yes,yes,intercom,,,revenuehero,,yes
+Epsilon3,https://www.epsilon3.io/,Summer 2021,12,2026-11-13T15:02,yes,yes,no,yes,intercom,,tourial,chilipiper,vimeo,no
+Double,https://www.doublehq.com,Summer 2021,80,2026-11-13T15:09,yes,yes,yes,yes,,,,chilipiper,vimeo,no
+Auctor,https://getauctor.com,Spring 2025,30,2026-11-13T15:09,yes,yes,no,no,,,,,,yes
+Spenmo,https://summitglobal.com/,Summer 2020,200,2026-11-13T15:09,yes,no,no,no,,,,,,
+Infisical,https://infisical.com,Winter 2023,70,2026-11-13T15:03,yes,yes,yes,yes,,,,cal_com,,yes
+MindFi,https://www.mindfi.co,Summer 2021,25,2026-11-13T15:09,yes,no,yes,yes,,,,,,
+throxy,https://throxy.com/,Spring 2025,55,2026-11-13T15:09,yes,no,no,no,,,,,,
+Meadow,https://getmeadow.com,Winter 2015,14,2026-11-13T15:03,yes,yes,yes,yes,hubspot_chat,,,,,no
+Constructable,https://www.constructable.ai/,Summer 2023,6,2026-11-13T15:09,yes,yes,no,yes,pylon,,,calendly,youtube,yes
+Quill,https://quill.co,Winter 2020,5,2026-11-13T15:09,yes,no,yes,no,,,,,,
+Centralize,https://www.usecentralize.com/,Winter 2024,9,2026-11-13T15:09,yes,yes,yes,yes,,,navattic,,,yes
+Vanta,https://vanta.com,Winter 2018,700,2026-11-13T15:09,yes,yes,no,yes,,qualified,,chilipiper,,yes
+IoTFlows Inc,https://www.iotflows.com/,Winter 2022,60,2026-11-13T15:10,yes,no,no,yes,,,,,,
+SubscriptionFlow,http://www.subscriptionflow.com,Winter 2022,9,2026-11-13T15:10,no,,,,,,,,,
+testRigor,https://testrigor.com,Summer 2021,25,2026-11-13T15:10,yes,yes,yes,yes,hubspot_chat zendesk,,,chilipiper,,yes
+Talentropy.ai,https://talentropy.ai/,Winter 2022,35,2026-11-13T15:04,yes,yes,no,yes,,,,,,no
+Mozart Data,http://www.mozartdata.com,Summer 2020,24,2026-11-13T15:07,yes,yes,yes,yes,,,,,,yes
+Bujeti,https://www.bujeti.com,Winter 2023,35,2026-11-13T15:11,yes,yes,no,yes,intercom,,,,,no
+Typewise,https://typewise.app,Summer 2022,12,2026-11-13T15:11,yes,yes,yes,yes,,,,,,yes
+MobileBoost,https://www.mobileboost.io/yc,Summer 2021,15,2026-11-13T15:11,yes,yes,no,no,,,,,,
+LogisticsOS,https://logisticsos.com,Winter 2021,6,2026-11-13T15:11,yes,yes,no,yes,,,,,,yes
+arnata,https://arnata.com,Winter 2021,15,2026-11-13T15:11,yes,yes,yes,no,,,,,,yes
+Greenboard,https://www.greenboard.com,Winter 2024,35,2026-11-13T15:08,yes,yes,no,no,,,,,,no
+Prosper,https://www.getprosper.ai?utm_source=yc&utm_medium=directory&utm_campaign=yc_directory,Summer 2023,60,2026-11-13T15:12,yes,no,yes,no,,,,,,
+CoinTracker,https://cointracker.com,Winter 2018,70,2026-11-13T15:12,no,,,,,,,,,
+Navattic,https://www.navattic.com/,Winter 2021,40,2026-11-13T15:12,yes,yes,yes,yes,,,navattic,chilipiper,,yes
+Ontop,https://www.getontop.com/,Winter 2021,186,2026-11-13T15:12,yes,yes,no,yes,,ada,,chilipiper,,yes
+fluke,https://flu.ke/,Summer 2021,26,2026-11-13T15:12,yes,no,no,no,intercom,,,,,
+Howdy.com,https://www.howdy.com/,Winter 2021,140,2026-11-13T15:12,yes,yes,no,yes,,,,,,yes
+SkydropX,http://skydropx.com,Summer 2018,320,2026-11-13T15:09,yes,no,no,no,hubspot_chat,,,,,
+Aleph Solutions (Alephee),https://www.alephee.com,Summer 2021,60,2026-11-13T15:12,yes,yes,no,no,,,,,,
+lapzo,https://www.lapzo.com,Summer 2021,135,2026-11-13T15:13,yes,no,no,no,hubspot_chat,,,,,
+Stardex,https://www.stardex.com,Summer 2021,9,2026-11-13T15:13,yes,yes,no,yes,,,,cal_com,,no
+Superbar,http://www.superbar.ai,Summer 2022,7,2026-11-13T15:13,yes,yes,no,yes,,,,cal_com,,yes
+Planbase,https://www.joinplanbase.com/,Summer 2024,6,2026-11-13T15:13,yes,yes,yes,no,,,,calendly,,yes
+Gauge,https://withgauge.com,Summer 2024,5,2026-11-13T15:13,yes,yes,yes,yes,,,,cal_com,,
+Kanda,https://www.getkanda.com/,Winter 2021,8,2026-11-13T15:13,no,,,,,,,,,
+Reality Defender,http://www.realitydefender.com,Winter 2022,54,2026-11-13T15:10,yes,yes,no,no,,,,,,yes
+Zuddl,http://www.zuddl.com,Summer 2020,120,2026-11-13T15:13,yes,yes,no,yes,,,,revenuehero,,yes
+Oway,https://www.oway.io,Summer 2024,16,2026-11-13T15:13,yes,yes,yes,no,,,,,,yes
+Noloco,https://noloco.io,Summer 2021,15,2026-11-13T15:13,yes,yes,yes,yes,intercom,,arcade,,,yes
+Wondercraft,https://wondercraft.ai/,Summer 2022,15,2026-11-13T15:13,yes,yes,no,yes,,,,,,yes
+Ironclad,http://ironcladapp.com,Summer 2015,700,2026-11-13T15:13,no,,,,,,,,,
+Reacher,https://reacherapp.com/,Summer 2025,10,2026-11-13T15:10,yes,yes,yes,yes,,,,,,
+Floatpays Inc,https://www.floatpays.com,Summer 2021,15,2026-11-13T15:13,yes,yes,no,no,,,,,,yes
+Stock Unlock,https://stockunlock.com/,Winter 2022,8,2026-11-13T15:08,yes,yes,yes,yes,,,,,,no
+AppX,https://appx.co.in,Summer 2021,30,2026-11-13T15:14,yes,yes,yes,no,,,,,,no
+SpecCheck,https://www.speccheckrx.com/,Winter 2023,5,2026-11-13T15:14,yes,no,yes,no,,,,,,
+Beau,https://beau.to,Summer 2021,5,2026-11-13T15:14,yes,yes,no,yes,,,,,,yes
+Fiber AI,https://www.fiber.ai/apis,Summer 2023,8,2026-11-13T15:14,yes,yes,yes,no,,,,calendly,,
+Superb AI,https://www.superb-ai.com,Winter 2019,80,2026-11-13T15:14,yes,no,yes,yes,hubspot_chat,,,,,
+Heron,https://www.herondata.io,Summer 2020,60,2026-11-13T15:14,yes,yes,yes,no,,,,calendly,,
+MarketForce,https://marketforce.io,Summer 2020,400,2026-11-13T15:14,yes,no,no,no,,,,,,
+Warp,https://www.warp.co/,Winter 2023,80,2026-11-13T15:14,yes,yes,yes,yes,,,,,,yes
+Respan,https://respan.ai,Winter 2024,17,2026-11-13T15:14,yes,yes,no,yes,,,,cal_com,,no
+Nest Genomics,https://nestgenomics.com,Winter 2022,14,2026-11-13T15:15,yes,yes,no,no,,,,,,yes
+Joy,http://withjoy.com,Summer 2016,100,2026-11-13T15:15,yes,no,yes,yes,,,,,vimeo,
+Chatwoot,https://www.chatwoot.com,Winter 2021,12,2026-11-13T15:15,yes,yes,yes,yes,chatwoot,,,,,no
+Genuity,https://gogenuity.com/,Summer 2021,31,2026-11-13T15:09,yes,yes,yes,yes,,,,calendly,,no
+Topo,https://www.topo.io/,Winter 2024,12,2026-11-13T15:15,yes,yes,yes,yes,hubspot_chat,,,,,yes
+UserGems,https://www.usergems.com,Summer 2014,100,2026-11-13T15:15,yes,yes,no,no,,,,,,yes
+Powerhouse AI,https://www.powerhouseai.com,Winter 2022,6,2026-11-13T15:16,yes,yes,no,no,,,,calendly,youtube,
+OpenReplay,https://www.openreplay.com/,Summer 2019,11,2026-11-13T15:16,yes,no,no,yes,crisp,,,,,
+Artie,https://www.artie.com/,Summer 2023,20,2026-11-13T15:16,yes,yes,yes,yes,,,,,,yes
+Spine AI,https://www.getspine.ai,Summer 2023,7,2026-11-13T15:13,yes,yes,no,yes,,,,,,
+Mixpanel,http://mixpanel.com,Summer 2009,410,2026-11-13T15:16,yes,yes,yes,yes,,,,,,yes
+Mesh,https://mesh.ai/,Summer 2020,50,2026-11-13T15:16,yes,yes,no,yes,,,,,,yes
+Coris,https://coris.ai/,Summer 2022,10,2026-11-13T15:16,yes,yes,no,no,,,,,,yes
+Biodock,https://www.biodock.ai,Winter 2021,8,2026-11-13T15:16,yes,yes,yes,no,,,,calendly,youtube,yes
+SpadeWorks,https://www.spadeworks.co,Winter 2022,13,2026-11-13T15:17,no,,,,,,,,,
+Contrario,https://contrario.ai,Winter 2025,20,2026-11-13T15:16,yes,yes,no,no,,,,,youtube,yes
+Bemlo,https://www.bemlo.com/en,Winter 2022,13,2026-11-13T15:17,yes,yes,no,no,,,,calendar_google,,
+Names & Faces,http://www.namesandfaces.com,Summer 2018,20,2026-11-13T15:17,yes,no,yes,yes,,,,,,
+Oneleet,https://www.oneleet.com/?utm_source=yc&utm_medium=bookface,Summer 2022,75,2026-11-13T15:16,yes,yes,no,yes,,,,default,,yes
+Observe.AI,https://observe.ai,Winter 2018,240,2026-11-13T15:17,yes,yes,no,no,,,,,,yes
+Zeit AI,https://zeit-ai.com/,Summer 2024,12,2026-11-13T15:17,yes,yes,yes,no,,,,,,yes
+GETASAP,https://www.getasap.us,Summer 2025,30,2026-11-13T15:17,yes,yes,no,no,,,,,,
+Truewind,https://www.trytruewind.com,Winter 2023,30,2026-11-13T15:11,yes,yes,no,no,,,,,,yes
+Elemeno Health,http://elemenohealth.com,Summer 2016,25,2026-11-13T15:17,yes,yes,no,no,,,,,,no
+Hubla,https://hub.la,Summer 2020,100,2026-11-13T15:17,yes,no,no,no,,,,,,
+Arketa,https://arketa.com,Summer 2020,55,2026-11-13T15:14,yes,yes,yes,yes,,,,revenuehero,,yes
+Clean,http://www.tryclean.ai,Fall 2026,5,2026-11-13T15:17,yes,yes,no,no,,,,calendly,,
+Malga,https://malga.io/,Summer 2021,46,2026-11-13T15:17,yes,no,no,no,,,,,youtube,
+Mesmer,https://mesmer.co,Spring 2025,7,2026-11-13T15:14,yes,yes,no,no,,,,,,yes
+Care GP,https://caregp.com.au/,Winter 2027,10,2026-11-13T15:18,yes,yes,no,yes,,,,calendly,,yes
+Levers,https://uselevers.com/,Summer 2022,8,2026-11-13T15:18,yes,no,yes,no,,,,,,
+RDash,https://www.rdash.io,Winter 2022,80,2026-11-13T15:18,no,,,,,,,,,
+Accord,https://inaccord.com,Winter 2020,20,2026-11-13T15:18,yes,yes,yes,yes,hubspot_chat,,,revenuehero,,no
+Salvy,https://www.salvy.com.br,Winter 2024,27,2026-11-13T15:18,no,,,,,,,,,
+OffDeal,https://offdeal.io,Winter 2024,25,2026-11-13T15:18,yes,yes,yes,no,,,,,,
+Arpio,https://arpio.io,Winter 2021,7,2026-11-13T15:18,yes,yes,no,yes,,,navattic,,wistia,yes
+Pide Directo,http://pidedirecto.mx,Summer 2021,150,2026-11-13T15:19,yes,no,no,yes,hubspot_chat,,,,,
+Milio,http://www.miliopay.com,Winter 2023,16,2026-11-13T15:19,yes,no,no,no,,,,,,
+Fleek,https://www.joinfleek.com/,Winter 2022,100,2026-11-13T15:19,yes,no,yes,no,,,,,,
+FirstWork,https://firstwork.com,Summer 2024,9,2026-11-13T15:19,yes,yes,no,no,,,,,,yes
+Basedash,https://www.basedash.com,Summer 2020,6,2026-11-13T15:13,yes,yes,yes,yes,,,,,,no
+Middleware,https://www.middleware.io,Winter 2023,40,2026-11-13T15:13,yes,yes,yes,yes,,,,,,no
+Swipe,https://getswipe.in,Summer 2021,60,2026-11-13T15:17,yes,yes,yes,yes,crisp,,,,,
+Glowing.io,http://www.glowing.io,Winter 2018,11,2026-11-13T15:20,yes,yes,yes,yes,hubspot_chat,,,,,yes
+PostHog,https://www.posthog.com,Winter 2020,150,2026-11-13T15:20,yes,no,yes,yes,,,,,,
+Pierre,https://pierre.co,Winter 2023,10,2026-11-13T15:20,yes,no,no,no,,,,,,
+Community Phone Company,https://www.communityphone.org/,Winter 2019,101,2026-11-13T15:20,yes,no,yes,yes,hubspot_chat,,,,,
+Farel,https://farel.io,Summer 2020,9,2026-11-13T15:20,yes,yes,no,yes,,,,,,yes
+Trellis AI,https://runtrellis.com/,Winter 2024,55,2026-11-13T15:20,yes,no,no,no,,,,,,
+Toku,https://trytoku.com/,Summer 2021,150,2026-11-13T15:20,yes,no,no,no,hubspot_chat,,,,,
+Candidately,https://www.candidately.com/,Summer 2017,9,2026-11-13T15:20,yes,yes,yes,yes,,,,cal_com,,no
+iLabService,https://www.ilabservice.ai,Summer 2018,50,2026-11-13T15:17,yes,yes,no,no,,,,calendly,youtube,
+Jestor,https://jestor.com,Summer 2021,12,2026-11-13T15:20,yes,yes,yes,yes,intercom,,,calendly,youtube,no
+Rinsed,https://www.rinsed.com,Winter 2021,80,2026-11-13T15:20,yes,yes,no,no,,,,,,yes
+Topline Pro,https://www.toplinepro.com,Winter 2021,28,2026-11-13T15:21,yes,no,yes,yes,,,,,,
+Justo,https://www.getjusto.com,Summer 2020,190,2026-11-13T15:21,yes,no,no,no,,,,,,
+Cabal,http://getcabal.com,Summer 2021,8,2026-11-13T15:21,yes,no,yes,yes,,,,,,
+Layerup,https://www.uselayerup.com/,Summer 2022,11,2026-11-13T15:21,yes,yes,no,yes,,,,,,yes
+Tandem,https://tandemspace.com/,Summer 2024,22,2026-11-13T15:21,yes,no,yes,no,,,,,,
+TyltGO,https://www.tyltgo.com/,Summer 2020,15,2026-11-13T15:21,no,,,,,,,,,
+Spire Law,https://spirelawfirm.com/,Winter 2019,10,2026-11-13T15:21,yes,no,no,no,,,,,,
+Odeko,http://www.odeko.com,Summer 2019,371,2026-11-13T15:18,yes,no,yes,no,,,,,,
+FIRST,https://firstdelivery.com/,Winter 2019,12,2026-11-13T15:21,yes,yes,yes,yes,,,,cal_com,,
+Conveo,https://conveo.ai/,Summer 2024,90,2026-11-13T15:21,yes,yes,yes,yes,,,,,,yes
+Arintra,https://www.arintra.com/,Winter 2022,50,2026-11-13T15:21,yes,yes,no,no,,,,hubspot_meetings,,no
+Omnistrate,http://www.omnistrate.com,Winter 2023,25,2026-11-13T15:21,yes,yes,yes,yes,,,,calendly,,
+inFeedo AI,https://infeedo.ai,Summer 2020,150,2026-11-13T15:22,yes,yes,no,yes,,,,calendly,,yes
+Expent Inc,https://www.expent.ai/,Winter 2021,10,2026-11-13T15:22,yes,yes,no,no,,qualified,,chilipiper,,no
+Quicknode,https://www.quicknode.com,Winter 2021,115,2026-11-13T15:22,yes,yes,yes,yes,,,,,,yes
+Nowadays,http://nowadays.ai/,Summer 2023,12,2026-11-13T15:22,yes,yes,yes,yes,,,,,,
+GetCrux,http://getcrux.ai/,Winter 2024,9,2026-11-13T15:22,yes,yes,no,yes,,,,calendly,youtube,
+Mailwarm,https://www.mailwarm.com,Summer 2020,10,2026-11-13T15:22,yes,no,yes,yes,crisp,,,calendly,,
+Santé,https://santehq.com/,Summer 2023,20,2026-11-13T15:22,yes,yes,no,no,,,,calendly,,yes
+Fintoc,https://fintoc.com,Winter 2021,60,2026-11-13T15:19,yes,no,no,no,,,,,vimeo,
+Polytomic,https://www.polytomic.com,Winter 2020,7,2026-11-13T15:22,yes,yes,yes,yes,intercom,,,calendly,,no
+Chima,https://www.withchima.com/,Winter 2023,7,2026-11-13T15:23,yes,yes,no,no,,,,,vimeo,yes
+Litnerd,https://litnerd.com/,Summer 2021,6,2026-11-13T15:23,no,,,,,,,,,
+Tella,https://tella.com,Summer 2020,7,2026-11-13T15:23,yes,no,yes,yes,,,,,wistia,
+QUIK,https://quikpago.com,Winter 2022,20,2026-11-13T15:23,no,,,,,,,,,
+Submittable,https://www.submittable.com/,Summer 2012,302,2026-11-13T15:23,no,,,,,,,,,
+Cofactr,https://www.cofactr.com/,Winter 2022,15,2026-11-13T15:17,yes,yes,yes,no,,,,,,yes
+Paragon,http://useparagon.com,Winter 2020,48,2026-11-13T15:24,yes,yes,yes,yes,,,,default,,yes
+Nano Technologies,http://www.vuiapp.vn,Winter 2021,17,2026-11-13T15:21,yes,no,no,no,,,,,vimeo youtube,
+SilkChart,https://www.silkchart.com,Summer 2022,8,2026-11-13T15:24,yes,yes,yes,yes,,,,calendly,youtube,yes
+OneFin,https://www.onefin.in,Winter 2017,50,2026-11-13T15:24,yes,yes,no,no,,,,,,yes
+Converge,http://www.runconverge.com,Summer 2023,13,2026-11-13T15:18,yes,yes,no,yes,,,,,,yes
+Magic,https://getmagic.com/,Winter 2015,350,2026-11-13T15:24,yes,no,yes,no,,,,,,
+Alice.tech,https://www.alice.tech/,Winter 2025,5,2026-11-13T15:24,yes,no,yes,no,,,,,,
+HyperTrader,https://gethypertrader.com,Summer 2021,10,2026-11-13T15:24,no,,,,,,,,,
+Trébol,https://gotrebol.com/,Winter 2022,14,2026-11-13T15:24,yes,no,no,yes,,,,,,
+Coperniq,https://coperniq.io,Winter 2023,6,2026-11-13T15:24,yes,yes,no,yes,,,,,,yes
+Nimble,http://www.hirenimble.com,Summer 2017,25,2026-11-13T15:24,yes,yes,no,no,,,,,,yes
+OlaClick,https://www.olaclick.com/,Winter 2021,30,2026-11-13T15:25,yes,no,no,yes,hubspot_chat,,,,,
+GrowthBook,https://www.growthbook.io,Winter 2022,46,2026-11-13T15:25,yes,yes,yes,yes,hubspot_chat,,,default,youtube,yes
+Delineate,https://delineate.pro/,Winter 2025,20,2026-11-13T15:25,yes,no,no,no,,,,,,
+Taskade,https://www.taskade.com,Summer 2019,6,2026-11-13T15:22,yes,no,yes,yes,,,,,,
+SigmaMind AI,https://sigmamind.ai?utm_source=yc&utm_medium=web,Summer 2022,12,2026-11-13T15:25,yes,yes,yes,yes,,,,calendly,,yes
+Common Paper,https://commonpaper.com/,Winter 2023,8,2026-11-13T15:25,yes,no,yes,yes,,,,,,
+Confido,https://www.confidotech.com,Summer 2021,65,2026-11-13T15:25,yes,yes,no,yes,,,,calendly,vimeo,yes
+Canary Technologies,https://www.canarytechnologies.com,Summer 2018,150,2026-11-13T15:25,yes,yes,no,yes,,,,,,yes
+Demodesk,https://demodesk.com,Winter 2019,25,2026-11-13T15:26,yes,yes,yes,yes,,,,,,
+Honeydew,https://honeydew.ai,Winter 2023,6,2026-11-13T15:23,yes,yes,yes,yes,,,,calendly,,yes
+doola,https://www.doola.com/,Summer 2020,43,2026-11-13T15:26,yes,yes,no,yes,hubspot_chat intercom,,,calendly,,yes
+Allus AI,https://allus.ai,Fall 2025,6,2026-11-13T15:20,yes,yes,no,no,,,,,,yes
+Rootly,https://rootly.com,Summer 2021,75,2026-11-13T15:26,yes,yes,yes,yes,,,,,,yes
+Deel,https://www.deel.com/,Winter 2019,7000,2026-11-13T15:26,yes,yes,no,yes,,,navattic,,,
+Explo,https://explo.co/,Winter 2020,24,2026-11-13T15:26,yes,no,yes,no,,,,,,
+Campfire,https://campfire.ai,Summer 2023,105,2026-11-13T15:27,yes,yes,yes,no,,,navattic,,,
+Type,https://type.ai,Winter 2023,5,2026-11-13T15:27,yes,no,yes,yes,,,,,,
+Lumina,https://www.lumibot.com,Winter 2022,12,2026-11-13T15:27,yes,no,yes,no,,,,,,
+Tractian,https://tractian.com,Winter 2021,530,2026-11-13T15:24,yes,yes,no,yes,,,,,,
+Lizza,https://lizza.link,Winter 2022,7,2026-11-13T15:27,yes,no,no,yes,,,,,,
+awen,https://www.awen.ai/,Winter 2025,6,2026-11-13T15:27,yes,yes,yes,yes,,,,calendly,,
+Intuned,https://intunedhq.com,Summer 2022,15,2026-11-13T15:27,yes,yes,yes,yes,,,,,,
+Panorama Education,https://www.panoramaed.com/,Summer 2013,350,2026-11-13T15:27,yes,yes,no,yes,,,,,wistia,yes
+Propexo,https://propexo.com,Winter 2023,6,2026-11-13T15:24,yes,yes,no,yes,,,,hubspot_meetings,,
+Close,https://close.com,Winter 2011,130,2026-11-13T15:27,yes,no,yes,yes,,,,savvycal,,
+DrDroid,https://drdroid.io/,Winter 2023,8,2026-11-13T15:27,yes,yes,yes,yes,,,,calendly,,
+SNAB,https://www.snabfinance.com/,Winter 2022,6,2026-11-13T15:27,yes,yes,yes,yes,hubspot_chat,,,,,no
+Font Awesome,http://fontawesome.com,Summer 2015,17,2026-11-13T15:27,yes,no,yes,yes,helpscout,,,,,
+WarpBuild,https://www.warpbuild.com,Summer 2021,14,2026-11-13T15:27,yes,yes,yes,yes,,,,cal_com,,no
+Triply,https://business.triply.co/,Winter 2024,18,2026-11-13T15:28,no,,,,,,,,,
+Happl,https://happl.com/,Winter 2022,11,2026-11-13T15:28,yes,yes,no,yes,,,,,,yes
+Rainforest,https://www.rainforestqa.com,Summer 2012,40,2026-11-13T15:28,yes,yes,no,no,intercom,,,,,yes
+The Ticket Fairy,https://www.ticketfairy.com/,Summer 2015,30,2026-11-13T15:25,yes,no,no,yes,,,,,,
+Vendoo,https://vendoo.co,Winter 2022,55,2026-11-13T15:28,yes,no,yes,yes,intercom,,,,,
+Padlet,https://padlet.com,Winter 2013,65,2026-11-13T15:28,yes,no,yes,yes,,,,,,
+Lighthouz AI,https://lighthouz.ai/,Summer 2024,8,2026-11-13T15:28,yes,yes,no,no,,,,calendly,,
+Belvo,https://belvo.com,Winter 2020,100,2026-11-13T15:22,yes,yes,yes,yes,hubspot_chat,,,,,no
+Lightdash,http://lightdash.com/,Summer 2020,23,2026-11-13T15:28,no,,,,,,,,,
+Ciro,https://www.ciro.io/,Summer 2022,5,2026-11-13T15:25,yes,yes,no,no,,,,,,yes
+TetraScience,https://www.tetrascience.com,Summer 2015,100,2026-11-13T15:28,yes,yes,no,no,,,,,wistia,yes
+10x Science,https://10xscience.com,Winter 2026,5,2026-11-13T15:29,yes,no,no,no,,,,cal_com,,
+Parrot Software 🦜,https://parrotsoftware.io/,Summer 2020,40,2026-11-13T15:28,yes,no,no,no,hubspot_chat,,arcade,,,
+Aviator,https://aviator.co,Summer 2021,6,2026-11-13T15:28,yes,yes,yes,yes,,,,,,yes
+Linkana,https://www.linkana.com,Winter 2020,21,2026-11-13T15:29,yes,no,no,no,,,,,,
+BioRender,https://www.biorender.com,Winter 2018,250,2026-11-13T15:29,yes,yes,yes,yes,,ada,,,,yes
+Luminai,https://www.luminai.com,Summer 2020,50,2026-11-13T15:26,yes,yes,no,no,,,,,,yes
+Spokn,https://getspokn.com/,Winter 2021,20,2026-11-13T15:29,yes,yes,no,yes,hubspot_chat,,,,,yes
+Model ML,https://www.modelml.com/,Winter 2024,180,2026-11-13T15:29,yes,yes,no,no,,,,,,yes
+Beacons,https://beacons.ai/,Summer 2019,25,2026-11-13T15:30,no,,,,,,,,,
+Kinter,https://kinter.ai,Winter 2020,30,2026-11-13T15:30,yes,yes,no,no,,,,,,yes
+Waterplan,http://waterplan.com,Summer 2021,20,2026-11-13T15:30,yes,no,no,no,,,,,,
+BuildBuddy,https://buildbuddy.io,Winter 2020,15,2026-11-13T15:30,yes,yes,yes,yes,,,,,,no
+Onebrief,https://onebrief.com,Summer 2021,200,2026-11-13T15:30,yes,no,yes,no,,,,,vimeo,
+Prembly (formerly Identitypass),https://prembly.com/,Winter 2022,80,2026-11-13T15:30,yes,yes,yes,yes,,,,,youtube,
+Distro,https://distro.app,Summer 2024,11,2026-11-13T15:30,yes,yes,no,yes,,,,,youtube,yes
+Unlayer,https://unlayer.com,Winter 2022,35,2026-11-13T15:30,yes,yes,yes,yes,,,,,,no
+Kapital Bank,https://www.kapital.mx,Winter 2022,3600,2026-11-13T15:30,no,,,,,,,,,
+BIK,https://bik.ai/,Summer 2020,55,2026-11-13T15:30,yes,yes,no,yes,,,,,,
+PropelAuth,https://www.propelauth.com,Winter 2022,5,2026-11-13T15:31,yes,yes,yes,yes,,,,calendly,,
+Repool,http://repool.com,Summer 2021,11,2026-11-13T15:28,yes,no,no,no,intercom,,,,,
+SalesPatriot,https://www.salespatriot.com/,Winter 2025,30,2026-11-13T15:31,yes,yes,no,no,,,,calendly,,no
+Kular,https://www.kular.ai,Winter 2022,12,2026-11-13T15:31,no,,,,,,,,,
+Superunit,http://superunit.com,Summer 2024,5,2026-11-13T15:31,yes,yes,no,yes,,,,,,yes
+Monumint,https://monumint.com,Winter 2024,10,2026-11-13T15:31,yes,yes,yes,no,,,,calendly,,no
+Quadrant Health,https://quadrant.health,Winter 2021,8,2026-11-13T15:31,yes,yes,no,no,,,,,,yes
+Exly,https://exlyapp.com/,Winter 2019,95,2026-11-13T15:31,yes,yes,yes,no,,,,,,
+Numeral,https://www.numeral.com/,Winter 2023,130,2026-11-13T15:31,yes,yes,no,yes,hubspot_chat,,,chilipiper,,yes
+Clad,https://withclad.com/,Winter 2023,7,2026-11-13T15:29,yes,yes,no,no,,,,,,
+Taiv,https://taiv.tv,Winter 2020,40,2026-11-13T15:29,yes,no,yes,yes,,,,,,
+LemonLime,https://www.lemonlime.com/,Summer 2026,5,2026-11-13T15:29,yes,no,yes,yes,,,,,,
+SINAI,http://www.sinai.com,Winter 2020,50,2026-11-13T15:32,yes,yes,no,no,hubspot_chat,,,,,no
+Luciq (formerly Instabug),https://luciq.ai,Winter 2016,250,2026-11-13T15:32,yes,yes,no,yes,hubspot_chat,,,,,yes
+Superorder,https://superorder.com/,Summer 2019,30,2026-11-13T15:32,yes,yes,no,yes,,,,,,no
+Tamarind Bio,https://www.tamarind.bio,Winter 2024,20,2026-11-13T15:32,yes,yes,yes,yes,,,,cal_com,,
+Hudson Labs (formerly Bedrock AI),https://www.hudson-labs.com/,Summer 2021,5,2026-11-13T15:32,yes,yes,yes,yes,,,,,,yes
+Scispot,https://scispot.io,Summer 2021,16,2026-11-13T15:32,no,,,,,,,,,
+Stormy,https://stormy.ai,Summer 2025,5,2026-11-13T15:32,no,,,,,,,,,
+Text Blaze,https://blaze.today,Winter 2021,9,2026-11-13T15:32,yes,yes,yes,yes,,,,hubspot_meetings,,
+Zip,https://ziphq.com/,Summer 2020,500,2026-11-13T15:32,yes,yes,no,no,,,,,wistia,yes
+NewsCatcher,https://newscatcherapi.com/,Summer 2022,22,2026-11-13T15:33,yes,yes,no,yes,,,,cal_com savvycal,,no
+Disclo,http://www.disclo.com,Summer 2022,10,2026-11-13T15:33,yes,yes,no,yes,,,,hubspot_meetings revenuehero,wistia,yes
+PickTrace,http://picktrace.com/company,Summer 2015,65,2026-11-13T15:33,no,,,,,,,,,
+HippoBuild,https://hippo.build,Winter 2022,5,2026-11-13T15:33,yes,no,no,no,,,,,,
+Advantage Club,https://www.advantageclub.co,Summer 2021,220,2026-11-13T15:27,yes,yes,no,no,,,,,,yes
+Cifrato,https://cifrato.ai,Winter 2025,17,2026-11-13T15:33,yes,yes,no,no,,,,,youtube,no
+Volopay,https://www.volopay.com/,Summer 2020,11,2026-11-13T15:33,yes,yes,yes,yes,intercom,,,,,no
+Cascade Space,https://cascadespace.com,Spring 2025,7,2026-11-13T15:34,yes,no,no,no,,,,,,
+Cercli,https://www.cercli.com,Summer 2023,28,2026-11-13T15:34,yes,yes,no,yes,,,,,,yes
+Sanifu,https://sanifu.ai,Summer 2022,5,2026-11-13T15:31,yes,no,yes,yes,hubspot_chat,,,calendly,,
+Novel,https://www.trynovel.com/,Summer 2020,15,2026-11-13T15:34,no,,,,,,,,,
+PoloTab,https://polotab.com,Winter 2023,18,2026-11-13T15:34,yes,no,no,no,,,,,,
+Velt,https://velt.dev,Winter 2022,15,2026-11-13T15:28,yes,yes,no,yes,intercom,,,calendly,,no
+Tavus,https://www.tavus.io,Summer 2021,75,2026-11-13T15:34,yes,yes,yes,yes,,,,calendly default,,yes
+UBITS,http://ubits.com,Summer 2018,300,2026-11-13T15:34,yes,no,no,no,zendesk,,,,,
+Stripe,http://stripe.com,Summer 2009,7000,2026-11-13T15:34,yes,yes,yes,yes,,,,,,yes
+Tesorio,https://www.tesorio.com,Summer 2015,53,2026-11-13T15:34,yes,yes,no,no,,,,,vimeo,yes
+Sytex,https://www.sytex.io,Summer 2022,22,2026-11-13T15:31,yes,no,no,no,,,,,,
+Infracost,https://infracost.io,Winter 2021,25,2026-11-13T15:34,yes,yes,yes,yes,,,,,,no
+"Elphinstone, Inc.",https://elphinstone.us/,Winter 2022,15,2026-11-13T15:35,yes,no,no,no,,,,,,
+Calltree,https://calltree.ai,Winter 2025,14,2026-11-13T15:35,yes,no,no,no,,,,,,
+Entvin,http://entvin.com?utm_source=yc,Summer 2022,5,2026-11-13T15:35,no,,,,,,,,,
+Letter,https://letter.dev,Fall 2026,6,2026-11-13T15:35,yes,no,yes,yes,,,,,,
+Vimcal,http://www.vimcal.com,Summer 2018,9,2026-11-13T15:35,yes,yes,yes,yes,,,,calendly,,
+Elevate,https://www.useelevate.dev/,Summer 2024,10,2026-11-13T15:32,yes,yes,no,no,,,,,,yes
+Spur,https://www.spurtest.com/,Summer 2024,15,2026-11-13T15:35,yes,yes,no,no,,,,cal_com,,no
+Humand,https://humand.co,Winter 2022,270,2026-11-13T15:32,yes,yes,no,no,,,,,wistia,no
+Windmill,https://windmill.dev,Summer 2022,7,2026-11-13T15:35,yes,no,no,yes,,,,,,
+AfterQuery,https://afterquery.com,Winter 2025,30,2026-11-13T15:35,yes,no,no,no,,,,,,
+Weave,http://getweave.com,Winter 2014,600,2026-11-13T15:35,yes,yes,yes,yes,,,,chilipiper,wistia,yes
+Meticulous,https://www.meticulous.ai,Summer 2021,15,2026-11-13T15:36,yes,yes,yes,no,,,,cal_com,vimeo,no
+Writesonic,https://writesonic.com/,Summer 2021,35,2026-11-13T15:36,yes,yes,yes,yes,,,,calendly,,
+Gusto,https://gusto.com,Winter 2012,2400,2026-11-13T15:36,no,,,,,,,,,
+RescueTime,http://rescuetime.com,Winter 2008,15,2026-11-13T15:36,yes,no,yes,yes,helpscout,,,calendly,youtube,
+borong,https://www.borong.com/,Winter 2020,80,2026-11-13T15:36,yes,yes,no,yes,,,,,,yes
+Alex,https://alex.com,Winter 2024,30,2026-11-13T15:36,yes,yes,no,no,,,,,,yes
+BrioHR,https://briohr.com/,Winter 2021,35,2026-11-13T15:36,yes,yes,no,yes,hubspot_chat,,,,vimeo,yes
+Estoca,https://www.estoca.com.br/,Winter 2021,150,2026-11-13T15:37,yes,no,no,no,hubspot_chat,,,,,
+farmtheory,http://farmtheory.in/,Winter 2020,65,2026-11-13T15:34,yes,no,no,no,,,,,,
+Fresh Factory,http://freshfactory.id/,Winter 2022,100,2026-11-13T15:37,yes,no,no,no,,,,,youtube,
+ZeroPath,https://zeropath.com,Summer 2024,10,2026-11-13T15:37,yes,yes,no,yes,,,,default,,no
+Peakflo,https://peakflo.co,Winter 2022,45,2026-11-13T15:34,yes,yes,yes,yes,hubspot_chat,,arcade,,,no
+Momo Medical,https://www.momomedical.com/,Summer 2021,10,2026-11-13T15:34,yes,no,no,no,,,,,,
+Trayd,https://www.buildtrayd.com/,Summer 2023,34,2026-11-13T15:37,yes,yes,no,no,,,,,,yes
+Ryse,https://www.rysemarket.com/,Winter 2024,13,2026-11-13T15:38,yes,yes,yes,yes,,,,,,yes
+Cactus,https://oncactus.com,Spring 2025,10,2026-11-13T15:38,yes,yes,no,no,,,,cal_com,,no
+Nash,https://www.usenash.com/,Summer 2021,40,2026-11-13T15:38,yes,no,no,no,,,,,,
+Punchcard,https://www.punchcard.com,Summer 2023,6,2026-11-13T15:38,yes,yes,no,no,,,,,,yes
+Tajir,https://tajir.app,Winter 2020,50,2026-11-13T15:38,yes,no,no,no,,,,,,
+Albiware Inc.,https://www.albiware.com,Summer 2022,12,2026-11-13T15:38,yes,yes,no,yes,hubspot_chat,,,,,yes
+Trackstar,https://www.trackstarhq.com/,Winter 2023,10,2026-11-13T15:35,yes,no,yes,yes,gorgias,,,,,
+Dripos,https://dripos.com,Summer 2020,35,2026-11-13T15:38,yes,no,yes,yes,hubspot_chat,,,,youtube,
+Osmind,https://osmind.org/,Summer 2020,55,2026-11-13T15:38,yes,no,yes,yes,,,,,,
+CaptivateIQ,https://www.captivateiq.com,Winter 2018,280,2026-11-13T15:38,yes,yes,no,yes,,,,,,yes
+Konta.com,http://konta.com/,Summer 2021,35,2026-11-13T15:39,yes,no,no,no,,,,,,
+Ahazou,https://ahazou.com,Summer 2021,27,2026-11-13T15:39,yes,no,no,no,,,,,youtube,
+Middesk,http://www.middesk.com,Winter 2019,140,2026-11-13T15:39,yes,yes,no,no,,,,,,yes
+Gas Pos,https://gaspos.co,Winter 2020,15,2026-11-13T15:39,no,,,,,,,,,
+Trackingplan,https://trackingplan.com,Winter 2022,17,2026-11-13T15:33,yes,yes,yes,yes,,,,cal_com,,no
+Abacum,https://www.abacum.ai/,Winter 2021,125,2026-11-13T15:39,yes,yes,no,no,,,,,youtube,yes
+Zentail,https://zentail.com,Summer 2012,30,2026-11-13T15:39,yes,yes,no,yes,intercom,,,calendly,,
+Snapdocs,http://snapdocs.com,Winter 2014,285,2026-11-13T15:39,yes,yes,no,no,hubspot_chat,,,,,yes
+Syncly,https://syncly.app/,Winter 2023,15,2026-11-13T15:39,yes,yes,no,no,,,,,,no
+cloud humans,https://www.cloudhumans.com,Winter 2021,30,2026-11-13T15:40,yes,no,no,no,,,,,,
+Vetcove,https://www.vetcove.com,Summer 2016,170,2026-11-13T15:40,no,,,,,,,,,
+Ukama,http://www.ukama.com,Summer 2020,7,2026-11-13T15:37,yes,no,no,yes,,,,,,
+Chariot,https://givechariot.com/,Summer 2022,24,2026-11-13T15:37,yes,yes,yes,no,,,,,,yes
+Laminar,https://laminar.com,Fall 2024,15,2026-11-13T15:40,yes,yes,yes,no,,,,,,no
+PocketSuite,https://pocketsuite.io,Winter 2016,30,2026-11-13T15:40,yes,no,yes,yes,,,,,,
+Ergo,https://joinergo.com,Winter 2025,9,2026-11-13T15:40,yes,yes,no,no,,,,calendly,,no
+Quartzy,https://www.quartzy.com,Summer 2011,100,2026-11-13T15:40,yes,yes,yes,yes,,,,,,yes
+ODWEN,https://www.odwen.co.in,Summer 2021,21,2026-11-13T15:40,no,,,,,,,,,
+Dealls – Jobs & Mentoring,https://dealls.com,Winter 2022,127,2026-11-13T15:40,no,,,,,,,,,
+Materee,https://materee.id,Summer 2022,20,2026-11-13T15:40,yes,no,no,no,,,,,,
+Cloudchipr,https://cloudchipr.com/,Winter 2023,25,2026-11-13T15:41,yes,yes,yes,yes,,,,revenuehero,,no
+Tank Payments,https://www.tankpayments.com/,Summer 2022,10,2026-11-13T15:41,yes,yes,no,no,,,,,vimeo,yes
+Curacel,https://curacel.co,Winter 2022,30,2026-11-13T15:41,yes,no,yes,no,intercom,,,,,
+Shift Health,https://www.shifthealth.io,Summer 2019,6,2026-11-13T15:38,yes,yes,no,no,,,,calendar_google,,no
+Tara AI,http://www.tara.ai,Winter 2015,13,2026-11-13T15:41,no,,,,,,,,,
+Porter,https://porter.run,Summer 2020,18,2026-11-13T15:41,yes,no,yes,yes,,,,,,
+SuperTokens,https://supertokens.com,Summer 2020,10,2026-11-13T15:35,yes,yes,yes,yes,pylon,,,,youtube,yes
+Storylane,https://www.storylane.io/,Summer 2021,55,2026-11-13T15:41,yes,yes,yes,yes,,,storylane,revenuehero,,no
+HockeyStack,https://hockeystack.com,Summer 2023,32,2026-11-13T15:41,yes,yes,no,yes,,,,revenuehero,,yes
+Strada,https://www.getstrada.com/,Summer 2023,16,2026-11-13T15:41,yes,yes,no,no,,,,,,yes
+Semble,https://www.sembleai.com,Fall 2025,14,2026-11-13T15:41,yes,yes,no,yes,,,,calendly,,no
+Salient,https://www.trysalient.com,Winter 2023,40,2026-11-13T15:41,yes,yes,no,no,,,,,,yes
+Draftwise,https://www.draftwise.com/,Summer 2020,50,2026-11-13T15:41,yes,yes,no,no,,,,,youtube,yes
+OneSchema,https://www.oneschema.co,Summer 2021,20,2026-11-13T15:42,yes,yes,yes,yes,intercom,,,chilipiper,,yes
+TeamNote,http://teamnoteapp.com,Winter 2015,11,2026-11-13T15:41,yes,no,yes,no,,,,,,
+SigNoz,https://signoz.io,Winter 2021,38,2026-11-13T15:41,yes,yes,yes,yes,,,,,,yes
+Meitre,http://meitre.com/,Winter 2018,9,2026-11-13T15:40,yes,no,yes,no,,,,,,
+Andy AI,https://with-andy.com,Winter 2024,5,2026-11-13T15:40,yes,yes,no,no,,,,calendly,,
+Poka Labs,https://www.pokalabs.com/,Summer 2024,6,2026-11-13T15:39,yes,yes,no,yes,,,,calendly,,yes
+Topship,https://topship.africa/,Winter 2022,20,2026-11-13T15:38,yes,yes,yes,no,,,,,,yes
