@@ -65,6 +65,6 @@ Yes/no columns are empty when the page wasn't read.
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it, chart it and quote it, with a link to the write-up you used or to this repository.
 
-> Cretsu, A. (2026). SaaS website research data (2026) [Data set]. Cueston. https://github.com/andreycretsu/saas-website-research
+> Cretsu, A. (2026). SaaS website research data (2026) [Data set]. Cueston. https://doi.org/10.5281/zenodo.25661947
 
 Found a mistake? Open an issue.

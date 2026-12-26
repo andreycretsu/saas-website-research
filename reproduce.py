@@ -3,7 +3,8 @@ import csv
 from pathlib import Path
 from statistics import median
 
-DATA = Path(__file__).parent / "data"
+HERE = Path(__file__).parent
+DATA = HERE / "data" if (HERE / "data").is_dir() else HERE  # Zenodo keeps all files in one folder
 
 
 def rows(name):
