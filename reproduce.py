@@ -49,9 +49,11 @@ print("  Median stated annual discount:", median(float(r["annual_discount_pct"])
 
 flows = [r for r in rows("saas-signup-flows-2026.csv") if r["destination"] != "did not load"]
 forms = [r for r in flows if r["destination"] == "sign-up form"]
-n = len(forms)
 print("Sign-up flows, 14 November 2026")
-show("Start button led to a sign-up form", n, len(flows))
+show("Start button led to a sign-up form", len(forms), len(flows))
+# Peakflo was corrected to a sign-up form on 28 December 2026, but its fields were not read in November
+forms = [r for r in forms if r["first_screen_fields"]]
+n = len(forms)
 show("Start button led to a demo or sales form", sum(r["destination"] == "demo or sales form" for r in flows), len(flows))
 print("  Median fields on the first screen:", median(int(r["first_screen_fields"]) for r in forms))
 show("Google sign-in", sum(r["google"] == "yes" for r in forms), n)

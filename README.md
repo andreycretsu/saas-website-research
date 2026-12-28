@@ -6,7 +6,7 @@ Open data from four studies of how B2B SaaS companies let buyers see, price, sig
 | --- | --- | --- | --- |
 | `data/saas-after-hours-2026.csv` | What a visitor can do on a B2B SaaS homepage without a human | 500 sites, 461 analysed | [After-hours buyer study](https://cueston.com/blog/saas-website-after-hours-buyer-study) |
 | `data/saas-pricing-pages-2026.csv` | What SaaS pricing pages show | 461 sites, 237 pricing pages read | [Pricing page study](https://cueston.com/blog/saas-pricing-page-study) |
-| `data/saas-signup-flows-2026.csv` | Where the "Get started" button leads and what the first sign-up screen asks | 194 sites, 169 loaded, 105 forms read | [Sign-up study](https://cueston.com/blog/saas-signup-ux-get-started-promise) |
+| `data/saas-signup-flows-2026.csv` | Where the "Get started" button leads and what the first sign-up screen asks | 194 sites, 169 loaded, 104 forms read | [Sign-up study](https://cueston.com/blog/saas-signup-ux-get-started-promise) |
 | `data/saas-onboarding-demo-tools-2026.csv` | Which product tour and interactive demo tools SaaS companies use | 26 tools across 1,125 companies | [Onboarding and demo tools study](https://cueston.com/blog/saas-onboarding-demo-tools-study) |
 
 ## Main findings
@@ -27,9 +27,9 @@ Open data from four studies of how B2B SaaS companies let buyers see, price, sig
 
 **Signing up (169 start buttons, 14 November 2026)**
 
-- 62% of start buttons led to a sign-up form, and 18% to a demo or sales form.
+- 62% of start buttons led to a sign-up form, and 19% to a demo or sales form.
 - The median first screen asks for 2 fields.
-- 54% of the 105 forms offer Google sign-in, and 9% offer Microsoft.
+- 55% of the 104 forms offer Google sign-in, and 9% offer Microsoft.
 
 **Onboarding and demo tools (1,125 companies found using one)**
 
@@ -68,3 +68,7 @@ Yes/no columns are empty when the page wasn't read.
 > Cretsu, A. (2026). SaaS website research data (2026) [Data set]. Cueston. https://doi.org/10.5281/zenodo.25661947
 
 Found a mistake? Open an issue.
+
+## Corrections
+
+- **28 December 2026:** six rows in `saas-signup-flows-2026.csv` had the wrong destination: Heyfood, Lumina, Matidor.com, Dripos, Text Blaze and Peakflo. Vaibhav Singhal of Needle found the first three. They are dated in the new `corrected_on` column. The share of start buttons that open a sales form went from 18% to 19%.
