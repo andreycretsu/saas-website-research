@@ -40,13 +40,13 @@ Run `python3 reproduce.py` to recompute the other figures from the CSV files. It
 
 ## How the data was collected
 
-**Homepages, pricing pages and sign-up flows.** We took a random sample of 500 companies tagged B2B or SaaS in the [Y Combinator directory](https://www.ycombinator.com/companies) and opened each homepage in headless Chrome. The pricing study followed links labelled "Pricing" or "Plans". The sign-up study followed the first self-serve button and stopped at the form; no accounts were created.
+**Homepages, pricing pages and sign-up flows.** We took a random sample of 500 active companies with at least 5 people, tagged B2B or SaaS in the [Y Combinator directory](https://www.ycombinator.com/companies) and opened each homepage in headless Chrome. The pricing study followed links labelled "Pricing" or "Plans": of the 459 homepages that loaded, 246 had one and 237 of those pages loaded. The write-up's shares of all homepages use 450 sites, leaving out the 9 whose pricing page didn't load. The sign-up study followed the first self-serve button and stopped at the form; no accounts were created.
 
 **Onboarding and demo tools.** We matched the scripts on company websites against each vendor's script address, and added public records such as vendor customer pages and published subprocessor lists. The file is aggregate, one row per tool.
 
 ## Limits
 
-- The first three files cover Y Combinator companies, so they lean towards younger, US-based startups.
+- The first three files cover Y Combinator companies, so they lean towards younger, US-based startups. Companies listed with fewer than 5 people are not included.
 - Text matching was in English. Tools that load only after a click, a form or cookie consent are missed.
 - The tools file is **not** a random sample. Every company is in it because we found a tool, so its percentages are shares of that list, not adoption rates across SaaS.
 - Pendo's count includes 186 companies that name it in a subprocessor list, which makes it easier to find than most tools.
